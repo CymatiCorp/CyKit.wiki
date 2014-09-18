@@ -1,5 +1,3 @@
-<img src=http://blueskynet.org/edu/emotkit.png></img>
-
 <img src='http://blueskynet.org/edu/emotKit1.png' width=80% height=80%></img>
 
 
