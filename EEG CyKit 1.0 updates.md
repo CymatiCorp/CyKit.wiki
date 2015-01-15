@@ -1,6 +1,28 @@
+Updates 2015
+
+Rewrote the python socket server so it doesn't crash when connecting, can now be
+ran indefinitely.<br><br> Set up Unity to connect and listen to the socket server
+and displays the data in a fancy interface.
+
+Unity EEG
+----------
+<img src='http://blueskynet.org/edu/dash/linear.png' width=80% height=80%></img>
+<img src='http://blueskynet.org/edu/dash/particle.png' width=80% height=80%></img>
+<img src='http://blueskynet.org/edu/dash/particle2.png' width=80% height=80%></img>
+<img src='http://blueskynet.org/edu/dash/particle3.png' width=80% height=80%></img>
+<img src='http://blueskynet.org/edu/dash/particle32.png' width=80% height=80%></img>
+<img src='http://blueskynet.org/edu/dash/radial.png' width=80% height=80%></img>
+<img src='http://blueskynet.org/edu/dash/spiral.png' width=80% height=80%></img>
+<br><br>
+Socket Connection to unity. Created a dashboard with 7 unique ways of viewing the<br>
+data sent.  
+
+
 mIRC EEG
 --------
 <img src='http://blueskynet.org/edu/emotKit1.png' width=80% height=80%></img>
+<br>
+Socket Connection to mIRC displaying EEG data. The peaks in the data were of me blinking.<br>
 
 The Hardware
 ============
