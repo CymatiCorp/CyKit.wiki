@@ -1,8 +1,15 @@
 Updates 2015
 
-Rewrote the python socket server so it doesn't crash when connecting, can now be
-ran indefinitely.<br><br> Set up Unity to connect and listen to the socket server
-and displays the data in a fancy interface.
+1. Rewrote the python socket server so it doesn't crash when connecting<br>
+ can now run indefinitely.
+
+2. Set up Unity to connect and listen to the socket server and displays 
+  the data in a fancy interface. (Unity Webplayer will require a policy
+  request to connect properly, stand-alone should work.) Will update soon.
+
+3. Set up to work with OpenVIBE, not sure if the formatting is correct,
+   may need to convert to "EBML" format. Investigating.
+
 
 Unity EEG
 ----------
