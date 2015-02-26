@@ -12,6 +12,15 @@ Updates 2015
 3. Set up to work with OpenVIBE, now uses the Generic Raw Telnet server.<br>
    It didn't use EBML and just accepted the bytes in a string. With a \n <br>
    terminating byte. Anything more or less would offset all data.<br>
+
+4. Added a print-out of the device information such as product name and the<br>
+    hardware paths.  You have to press Enter to continue on from that page.<br>
+    this is more debug information than anything. I seemed to have multiple <br>
+    product names show up for my device which was creating multiple threads that<br>
+    slowed emokit down (ie doing twice the work). <br>
+    https://github.com/openyou/emokit/issues/142 <br>
+    Check in here, if you discover something similar.<br>
+
 <br>
    ```See Cyos.py```
 
