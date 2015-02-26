@@ -2,7 +2,6 @@ Updates 2015
 
 1. Rewrote the python socket server so it will reconnect<br>
  after being disconnected. <br>
-<br>
 ```See stream.py```
 
 2. Set up Unity to connect and listen to the socket server and displays <br>
@@ -12,6 +11,7 @@ Updates 2015
 3. Set up to work with OpenVIBE, now uses the Generic Raw Telnet server.<br>
    It didn't use EBML and just accepted the bytes in a string. With a \n <br>
    terminating byte. Anything more or less would offset all data.<br>
+   ```See Cyos.py```
 
 4. Added a print-out of the device information such as product name and the<br>
     hardware paths.  You have to press Enter to continue on from that page.<br>
@@ -21,8 +21,6 @@ Updates 2015
     https://github.com/openyou/emokit/issues/142 <br>
     Check in here, if you discover something similar.<br>
 
-<br>
-   ```See Cyos.py```
 
 Unity EEG
 ----------
