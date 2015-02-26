@@ -1,7 +1,8 @@
 Updates 2015
 
 1. Rewrote the python socket server so it will reconnect<br>
- after being disconnected.<br>
+ after being disconnected. <br>
+```See stream.py```
 
 2. Set up Unity to connect and listen to the socket server and displays <br>
   the data in a fancy interface. (Unity Webplayer will require a policy<br>
@@ -10,6 +11,7 @@ Updates 2015
 3. Set up to work with OpenVIBE, now uses the Generic Raw Telnet server.
    It didn't use EBML and just accepted the bytes in a string. With a \n
    terminating byte. Anything more or less would offset all data.
+   ```See Cyos.py```
 
 Unity EEG
 ----------
