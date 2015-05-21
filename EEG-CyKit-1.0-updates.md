@@ -24,13 +24,13 @@ Updates 2015
 
 Unity EEG
 ----------
-<img src='http://blueskynet.org/edu/dash/linear.png' width=80% height=80%></img>
-<img src='http://blueskynet.org/edu/dash/particle.png' width=80% height=80%></img>
-<img src='http://blueskynet.org/edu/dash/particle2.png' width=80% height=80%></img>
-<img src='http://blueskynet.org/edu/dash/particle3.png' width=80% height=80%></img>
-<img src='http://blueskynet.org/edu/dash/particle32.png' width=80% height=80%></img>
-<img src='http://blueskynet.org/edu/dash/radial.png' width=80% height=80%></img>
-<img src='http://blueskynet.org/edu/dash/spiral.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/linear.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/particle.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/particle2.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/particle3.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/particle32.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/radial.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/dash/spiral.png' width=80% height=80%></img>
 <br><br>
 Socket Connection to unity. Created a dashboard with 7 unique ways of viewing the<br>
 data sent.  
@@ -38,7 +38,7 @@ data sent.
 
 mIRC EEG
 --------
-<img src='http://blueskynet.org/edu/emotKit1.png' width=80% height=80%></img>
+<img src='http://cymaticorp.com/edu/emotKit1.png' width=80% height=80%></img>
 <br>
 Socket Connection to mIRC displaying EEG data. The peaks in the data were of me blinking.<br>
 
