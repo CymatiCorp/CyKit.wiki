@@ -1,7 +1,4 @@
 
-How to Install CyKIT
-=
-
 Step 1.
 -
 <img src="https://raw.githubusercontent.com/CymatiCorp/CyKit/git-images/HowTo/A/step1.png"><br>
