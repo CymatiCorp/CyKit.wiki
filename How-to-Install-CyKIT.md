@@ -1,5 +1,5 @@
 
-How to Install CyKIT.
+How to Install CyKIT
 =
 
 Step 1.
