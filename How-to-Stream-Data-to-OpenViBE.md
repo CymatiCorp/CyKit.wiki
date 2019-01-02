@@ -64,8 +64,8 @@ the various settings available to CyKIT.
 The header information is not however useful to programs like OpenViBE, so we include this config flag to<br>
 disable sending this extra info. <br><Br>
 
-`+nobattery` by default, the battery and quality settings are mixed into the data. CyKIT sorts this data <br>
-and sends it via two bytes, which is appended to the EEG data packet.  <br><br>
+`+nobattery` by default, the battery and quality settings are mixed into the data. <br>
+ CyKIT sorts this data and sends it via two bytes, which is appended to the EEG data packet.  <br><br>
 
 The battery and quality information are not in any format recognizable by OpenViBE, so this data should be removed<br>
 to satisfy the OpenViBE format. <br><br>
