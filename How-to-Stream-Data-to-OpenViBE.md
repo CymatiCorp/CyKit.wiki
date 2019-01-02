@@ -56,10 +56,10 @@ By default, this option enables `+eegmode` which will send only EEG data, (ignor
 which could potentially corrupt the stream of data.)  It sets this to EEG data by default, because<br>
 otherwise there would be no way to indicate if the data stream is for EEG data, or Gyro data. <br><br>
 
-`+noheader` by default, CyKIT will send header information to both "Generic" TCP servers, and a websocket <br>
-server.  This header information includes various useful information about what config settings were set <br>
-to run the CyKIT server. This header information is passed along, so that other programs can make use of<br>
-the various settings available to CyKIT. 
+`+noheader` by default, CyKIT will send header information to both "Generic" TCP servers, and a <br>
+websocket server.  This header information includes various useful information about what config <br> 
+settings were set to run the CyKIT server. This header information is passed along, so that other <br>
+programs can make use of the various settings available to CyKIT. 
 
 The header information is not however useful to programs like OpenViBE, so we include this config flag to<br>
 disable sending this extra info. <br><Br>
