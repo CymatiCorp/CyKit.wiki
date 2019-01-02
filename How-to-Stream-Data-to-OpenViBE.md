@@ -205,19 +205,19 @@ displaying data from your EEG device. <br><br>
 If data is being streamed properly, data should look similar to this. <br><br>
 
 `Matrix Display` 
-For EPOC+ headset, you would see the microvoltage leveling off somewhere around `4200 uv` in the `Matrix Display` <br>
-Results will of course vary, but for EPOC+ it is typical for the EEG device to start somewhere around `2000 uv` <br>
+For EPOC+ headset, you would see the microvoltage leveling off somewhere around `4200 uv` in the `Matrix Display` 
+Results will of course vary, but for EPOC+ it is typical for the EEG device to start somewhere around `2000 uv` 
 before it levels off at `4200 uv` <br><br>
 
 `Signal Display`
-This window renders the microvoltage data to a graph. OpenViBE does a lot of "scaling" behind the scenes. <br>
-This is why when it first begins rendering the data, you will see thick black data plots. This is normal, <br>
-it is what the data rendering would look like if you were zoomed in close.   After a number of seconds of <br>
-data collection, you should notice the data plots start to look more like EEG data plots that you'd expect to see. br>
-If you tap the headset, the static electricity from your fingertip should send a spike in the data. which may be<br>
-visible as both a negative and positive plot. Indicating it detected both a negative and positive static charge<br>
+This window renders the microvoltage data to a graph. OpenViBE does a lot of "scaling" behind the scenes. 
+This is why when it first begins rendering the data, you will see thick black data plots. This is normal, 
+it is what the data rendering would look like if you were zoomed in close.   After a number of seconds of 
+data collection, you should notice the data plots start to look more like EEG data plots that you'd expect to see. 
+If you tap the headset, the static electricity from your fingertip should send a spike in the data. which may be
+visible as both a negative and positive plot. Indicating it detected both a negative and positive static charge
 relative to the headsets averaged baseline it has been collecting from the reference sensors. <br><br>
-If you tap the headset sensors, it is normal for `all` of the sensors to seem to be affected.<br> 
+If you tap the headset sensors, it is normal for `all` of the sensors to seem to be affected.<br>
 This typically occurs when the reference sensor has not been grounded like it normally would be to the scalp
 of the user. <br><br>
 
