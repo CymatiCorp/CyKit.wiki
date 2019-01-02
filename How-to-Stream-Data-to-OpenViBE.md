@@ -51,7 +51,7 @@ and between a TCP stream that may be used by an HTTP web socket. (Requiring a ha
 
 This option is used to remove the first two bytes of data that is typically sent in the data stream. <br>
 Where the two bytes are [COUNTER] [INTERPOLATE]  <br><br>
-[COUNTER] being the EEG packet number 0 - 127 (or 0 - 255 for 256 mode) <br>
+[COUNTER] being the EEG packet number 0 - 127 (or 0 - 255 for 256hz mode) <br>
 [INTERPOLATE] being the number `16` for EEG data, and `32` to indicate data is gyro data. <br><br>
 
 by default, this option enables `+eegmode` which will send only EEG data, (ignoring Gyro data <br>
@@ -220,7 +220,44 @@ If you tap the headset sensors, it is normal for `all` of the sensors to seem to
 This typically occurs when the reference sensor has not been grounded like it normally would be to the scalp
 of the user. <br><br>
 
-This concludes the tutorial for setting up OpenViBE with CyKIT.
+Exiting OpenViBE and CyKIT Programs
+-
+
+The correct procedure is as follows:
+
+* Click `Stop` on the `Acquisition Server`
+* Click `Disconnect` on `Acquisition Server`
+* Close `Acquisition Server` Click (X)
+* Save any Scenarios you want saved, and Close `OpenViBE Designer` Click (X)
+* Press `CTRL + BREAK (PRT SCR)` for a clean break from CyKIT, or Click (X)
+
+```
+Note: Closing these programs in any other order, will likely end with  
+program hangups, or a variety of error messages.  It is not crucial to close 
+these programs in this order, but will just not be clean exits, and you may have 
+to re-insert some settings that would ordinarily have been saved by a clean exit.
+```
+
+Including Counter as a Channel (Optional Step)
+-
+In the `Driver Properties` of the `Acquisition Server`, you can set 
+
+○  Number of channels: `14` <br>
+
+instead to:
+
+○  Number of channels: `16` <br>
+
+Then remove the `+nocounter` from the CyKIT server config parameters.
+
+<img src="https://raw.githubusercontent.com/CymatiCorp/CyKit/git-images/HowTo/B/step11.png"><br>
+
+This will incorporate the `[Counter]` data into your OpenViBE signal,  <br>
+This is useful if you want to verify all of your packets are being sent. <br>
+It will however throw some of OpenViBE's signal detection off balance <br>
+(Matrix data entries red), that is to be expected. <br><br>
+
+
 
 Override OpenViBE Sample Block (Optional Step)
 -
