@@ -81,7 +81,7 @@ Where NNN is a number between 001 and 999. This delay will occur before each pac
 to the openViBE server. (This will relate to Step 5. determining `Sample counter per sent block`) <br><br>
 Default for ovsamples is 004. <br><br>
 CyKIT can set the sample block to any number between 001 and 999. However OpenViBE only allows specific block sizes.<br><br>
-OpenViBE allows for the following sample block sizes: `004, 016, 032, 064, 128, 256, 512` Where the larger the<br>
+OpenViBE allows for the following sample block sizes: `004, 016, 032, 064, 128, 256, 512` <br> Where the larger the
 packet block is, the longer it will take to be processed by OpenViBE functions.<br><br>
 (See below, for altering OpenViBE to accept 001 packet samples, for faster stream processing.)
 <br><br>
