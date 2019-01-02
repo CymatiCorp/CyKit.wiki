@@ -190,6 +190,9 @@ that arrow, to the pink arrow that says `Data [Signal]` on `Signal Display`
 
 Step 9.
 -
+
+* Turn on EEG device.
+
 * Return to `OpenViBE Acquisition Server` and click `Play` (Verify you are already Connected.)
 
 * Return to `OpenViBE Designer` and click `Play` button (in the top menu).
