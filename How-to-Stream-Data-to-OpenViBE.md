@@ -43,7 +43,7 @@ This option indicates an OpenViBE data stream will be sent in a format readable 
 `Generic Raw Telnet Reader` format. (More information in Step 5.)
 
 `+generic` 
-This option indicates a generic TCP stream has been created. (This is set by default for the `+openvibe` option) <br>
+This option indicates a generic TCP stream has been created. <br>
 Mainly used to differentiate between a generic TCP stream, that anything can connect to <br>
 and between a TCP stream that may be used by an HTTP web socket. (Requiring a handshake.)  <br><br>
 
