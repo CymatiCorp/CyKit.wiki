@@ -44,7 +44,7 @@ This option indicates an OpenViBE data stream will be sent in a format readable 
 
 `+generic` 
 This option indicates a generic TCP stream has been created. <br>
-Mainly used to differentiate between a generic TCP stream, that anything can connect to <br>
+Mainly used to differentiate between a generic TCP stream, that anything can connect to 
 and between a TCP stream that may be used by an HTTP web socket. (Requiring a handshake.)  <br><br>
 
 `+nocounter` This option is used to remove the first two bytes of data that is typically sent in the data stream. <br>
@@ -52,13 +52,13 @@ Where the two bytes are [COUNTER] [INTERPOLATE]  <br><br>
 [COUNTER] being the EEG packet number 0 - 127 (or 0 - 255 for 256hz mode) <br>
 [INTERPOLATE] being the number `16` for EEG data, and `32` to indicate data is gyro data. <br><br>
 
-By default, this option enables `+eegmode` which will send only EEG data, (ignoring Gyro data <br>
-which could potentially corrupt the stream of data.)  It sets this to EEG data by default, because<br>
-otherwise there would be no way to indicate if the data stream is for EEG data, or Gyro data. <br><br>
+By default, this option enables `+eegmode` which will send only EEG data, (ignoring Gyro data
+which could potentially corrupt the stream of data.)  It sets this to EEG data by default, because
+otherwise there would be no way to indicate if the data stream is for EEG data, or Gyro data.
 
-`+noheader` by default, CyKIT will send header information to both "Generic" TCP servers, and a <br>
-websocket server.  This header information includes various useful information about what config <br> 
-settings were set to run the CyKIT server. This header information is passed along, so that other <br>
+`+noheader` by default, CyKIT will send header information to both "Generic" TCP servers, and a 
+websocket server.  This header information includes various useful information about what config 
+settings were set to run the CyKIT server. This header information is passed along, so that other
 programs can make use of the various settings available to CyKIT. 
 
 The header information is not however useful to programs like OpenViBE, so we include this config flag to<br>
@@ -67,17 +67,17 @@ disable sending this extra info. <br><Br>
 `+nobattery` by default, the battery and quality settings are mixed into the data. <br>
  CyKIT sorts this data and sends it via two bytes, which is appended to the EEG data packet.  <br><br>
 
-The battery and quality information are not in any format recognizable by OpenViBE, so this data should be removed<br>
+The battery and quality information are not in any format recognizable by OpenViBE, so this data should be removed
 to satisfy the OpenViBE format. <br><br>
 
-`+ovdelay:NNN` is a custom delay counter, designed to work in milliseconds, but results may vary by CPU speed. <br>
+`+ovdelay:NNN` is a custom delay counter, designed to work in milliseconds, but results may vary by CPU speed. 
 Where NNN is a number between 001 and 999. This delay will occur before each packet is sent to OpenViBE. <br><br>
 
 `+float` determines the format the microvoltage data will be sent in. (32-bit big-endian float)  "Big Endian"
 
 `+integer` determines the format the microvoltage data will be sent in. (16-bit unsigned integer) "Big Endian"
 
-`+ovsamples:NNN` defines how many samples will be collected in a block of data, before sending <br>
+`+ovsamples:NNN` defines how many samples will be collected in a block of data, before sending 
 to the openViBE server. (This will relate to Step 5. determining `Sample counter per sent block`) <br><br>
 Default for ovsamples is 004. <br><br>
 CyKIT can set the sample block to any number between 001 and 999. However OpenViBE only allows specific block sizes.<br><br>
