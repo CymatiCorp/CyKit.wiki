@@ -47,7 +47,7 @@ This option indicates a generic TCP stream has been created. <br>
 Mainly used to differentiate between a generic TCP stream, that anything can connect to 
 and between a TCP stream that may be used by an HTTP web socket. (Requiring a handshake.)  <br><br>
 
-`+nocounter` This option is used to remove the first two bytes of data that is typically sent in the data stream. <br>
+`+nocounter` This option is used to remove the first two bytes of data that is typically sent in the data stream. 
 Where the two bytes are [COUNTER] [INTERPOLATE]  <br><br>
 [COUNTER] being the EEG packet number 0 - 127 (or 0 - 255 for 256hz mode) <br>
 [INTERPOLATE] being the number `16` for EEG data, and `32` to indicate data is gyro data. <br><br>
@@ -61,7 +61,7 @@ websocket server.  This header information includes various useful information a
 settings were set to run the CyKIT server. This header information is passed along, so that other
 programs can make use of the various settings available to CyKIT. 
 
-The header information is not however useful to programs like OpenViBE, so we include this config flag to<br>
+The header information is not however useful to programs like OpenViBE, so we include this config flag to 
 disable sending this extra info. <br><Br>
 
 `+nobattery` by default, the battery and quality settings are mixed into the data. <br>
