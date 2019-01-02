@@ -47,14 +47,12 @@ This option indicates a generic TCP stream has been created. (This is set by def
 Mainly used to differentiate between a generic TCP stream, that anything can connect to <br>
 and between a TCP stream that may be used by an HTTP web socket. (Requiring a handshake.)  <br><br>
 
-`+nocounter` This flag 
-
-This option is used to remove the first two bytes of data that is typically sent in the data stream. <br>
+`+nocounter` This option is used to remove the first two bytes of data that is typically sent in the data stream. <br>
 Where the two bytes are [COUNTER] [INTERPOLATE]  <br><br>
 [COUNTER] being the EEG packet number 0 - 127 (or 0 - 255 for 256hz mode) <br>
 [INTERPOLATE] being the number `16` for EEG data, and `32` to indicate data is gyro data. <br><br>
 
-by default, this option enables `+eegmode` which will send only EEG data, (ignoring Gyro data <br>
+By default, this option enables `+eegmode` which will send only EEG data, (ignoring Gyro data <br>
 which could potentially corrupt the stream of data.)  It sets this to EEG data by default, because<br>
 otherwise there would be no way to indicate if the data stream is for EEG data, or Gyro data. <br><br>
 
