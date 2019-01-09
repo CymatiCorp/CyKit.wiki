@@ -25,7 +25,7 @@ Step 3.
 ```
 (No Signal, Not Paired)
 Left light will be bright and blink on/off every second, 
-when no headset signal is detected. Device is not paired.
+No headset signal is detected. Device is not paired.
 ```
 <hr>
 
