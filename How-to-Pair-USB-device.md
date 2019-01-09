@@ -24,8 +24,8 @@ Step 3.
 <img src="https://raw.githubusercontent.com/CymatiCorp/CyKit/git-images/HowTo/C/A.png" width=15% height=15% /><br>
 ```
 (No Signal, Not Paired)
-Left light will be bright and blink on/off every second, when no headset signal is detected.
-Device is not paired.
+Left light will be bright and blink on/off every second, 
+when no headset signal is detected. Device is not paired.
 ```
 <hr>
 
